@@ -1,0 +1,20 @@
+{
+  "slug": "one-codebase-three-apps",
+  "title": "One Codebase, Three Apps",
+  "subtitle": "Build a real code editor for the browser, the desktop and Android - and ship it asking for nothing",
+  "imprint": "Zero Permission Press",
+  "language": "en",
+  "published": "2026-12-13",
+  "rights": "Copyright held by the publisher. The companion source code is MIT licensed.",
+  "identifier": "urn:uuid:7b3c1e52-9a4d-4f18-bd20-6c5f8e2a1d93",
+  "description": "A practical account of building one editor three times - as a web page, a desktop app and an Android app - from a single body of code, with privacy as the constraint that shapes every decision. Covers running untrusted code safely, the sandboxes each platform gives you, opening files without asking for storage permission, and the tests that catch what no user interface will.",
+  "subjects": [
+    "Computers / Programming / General",
+    "Computers / Software Development & Engineering / General",
+    "Computers / Security / General",
+    "Computers / Web / Web Programming"
+  ],
+  "frontMatter": [
+    "01-about"
+  ]
+}

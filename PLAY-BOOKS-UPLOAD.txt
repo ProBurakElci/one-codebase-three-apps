@@ -1,0 +1,237 @@
+====================================================================
+ PLAY BOOKS YUKLEME PAKETI
+ One Codebase, Three Apps
+====================================================================
+
+Bu dosya, Play Kitaplar Is Ortagi Merkezi'ne yuklerken ihtiyacin olan
+her alanin hazir metnini icerir. Kopyala-yapistir.
+
+ONEMLI: Yuklemeyi senin yapman gerekiyor. Ben senin Google hesabina
+giris yapamam - sifre giremem, hesap acamaz, magazaya yayin yapamam.
+Bunun nedenini ve riskleri en altta "OKUMADAN YUKLEME" basliginda
+yazdim. Lutfen once orayi oku.
+
+
+--------------------------------------------------------------------
+1. DOSYALAR
+--------------------------------------------------------------------
+
+Kitap dosyasi:
+  dist/one-codebase-three-apps.epub          (EPUB 3, ~200 KB)
+
+Kapak:
+  cover/cover.jpg                            (1600 x 2400, JPEG, 2:3)
+
+Her ikisi de 27 maddelik yapisal kontrolden gecti (build/check.js).
+Kapak orani 2:3 - magazalarin standart kitap orani.
+
+
+--------------------------------------------------------------------
+2. METADATA - KOPYALA YAPISTIR
+--------------------------------------------------------------------
+
+TITLE
+One Codebase, Three Apps
+
+SUBTITLE
+Build a real code editor for the browser, the desktop and Android - and ship it asking for nothing
+
+CONTRIBUTOR / AUTHOR
+Zero Permission Press
+
+  >> "Yazar ismi olmasin" dedin. Play Kitaplar'da katkida bulunan
+     alani bos birakilamaz - her kitabin bir kunyesi olmak zorunda.
+     Cozum gercek isim degil, YAYINEVI ADI kullanmak. Bu tamamen
+     normal ve yaygin bir uygulamadir.
+     "Zero Permission Press" ismini ben onerdim; begenmezsen
+     book.json icindeki "imprint" alanini degistirip
+     build/epub.js'i yeniden calistir, kapak ve EPUB birlikte
+     guncellenir.
+
+PUBLISHER
+Zero Permission Press
+
+LANGUAGE
+English
+
+DESCRIPTION  (magaza sayfasi aciklamasi)
+--------------------------------------------------------------------
+One program, built three times: as a web page, as a desktop app for
+Windows, macOS and Linux, and as an Android app - from a single body
+of shared code, with a test that fails when the three drift apart.
+
+The program is a code editor. It highlights seventeen languages, runs
+JavaScript and HTML for real, opens and saves files, and fits in a few
+hundred kilobytes. The Android build declares no permissions at all -
+not storage, not internet - and this book does not skip over what that
+decision cost.
+
+Inside:
+
+- Why a textarea beats a hand-written caret, and what you sign up for
+  when you reimplement one
+- Running untrusted code so that an endless loop cannot freeze your
+  app, and why a Web Worker is the only answer that works
+- Electron and Android WebView defaults that are wrong when the page
+  runs code a stranger pasted, and how to turn them off
+- Opening and saving real files on Android without a storage
+  permission - and the one-character mode flag that silently corrupts
+  a file on every save
+- Why a page loaded from file:// cannot start a Web Worker, and what
+  that costs you before you notice
+- Tests for properties that have no user interface at all
+
+Every file quoted is in a public MIT-licensed repository, including
+the tests - so a claim here can be broken and watched to fail.
+
+For developers comfortable with JavaScript. No prior Electron,
+Android or Kotlin experience assumed.
+--------------------------------------------------------------------
+
+CATEGORIES (BISAC)
+  COM051000  Computers / Programming / General
+  COM051230  Computers / Software Development & Engineering / General
+  COM053000  Computers / Security / General
+  COM060160  Computers / Web / Web Programming
+
+  >> Partner Center kendi kategori secicisini kullanir. Yukaridaki
+     BISAC kodlarini ya da en yakin eslesmelerini sec.
+
+KEYWORDS (alan varsa)
+  javascript, electron, android, webview, web worker, privacy,
+  cross-platform, code editor, kotlin, software engineering
+
+ISBN
+  (yok - bos birak)
+
+  >> eKitap icin ISBN zorunlu degil; ISBN vermezsen Google kendi
+     tanimlayicisini (GGKEY) atar. Turkiye'de ISBN almak istersen
+     Kultur ve Turizm Bakanligi ISBN Ajansi uzerinden basvurulur
+     ve ucretsizdir, ama bu kitap icin gerekli degil.
+
+PUBLICATION DATE
+  2026-12-13
+
+RIGHTS / TERRITORY
+  Worldwide  (ya da baslangic icin sadece Turkiye + ABD)
+
+DRM
+  Kapali onerilir. Kitap zaten MIT lisansli bir projeyi anlatiyor;
+  DRM hem okuyucuyu rahatsiz eder hem de mesajla celisir.
+
+FIYAT ONERISI
+  USD 7.99  /  TRY ~ 149
+  veya tanitim icin ilk ay USD 4.99
+
+  >> Teknik kisa kitaplar icin 5-10 USD araligi normaldir. Cok dusuk
+     fiyat ciddiyetsiz gorunur, cok yuksek fiyat bilinmeyen bir
+     kunye icin satmaz.
+
+
+--------------------------------------------------------------------
+3. YUKLEME ADIMLARI (senin yapman gerekenler)
+--------------------------------------------------------------------
+
+1. play.google.com/books/publish adresine kendi Google hesabinla
+   gir. Hesabin yoksa yayinci basvurusu yap.
+
+2. Yayinci hesabi icin Google su bilgileri ister:
+     - kimlik / isletme bilgisi
+     - vergi bilgisi (Turkiye icin TC kimlik veya vergi no)
+     - odeme icin banka hesabi
+   Bunlarin hicbirini ben giremem ve girmemeliyim. Senin kendi
+   bilgilerin, senin girmen gerekiyor.
+
+3. Book Catalog > Add Book > yukaridaki metadata'yi gir.
+
+4. Content sekmesinde EPUB'i yukle:
+     dist/one-codebase-three-apps.epub
+
+5. Cover sekmesinde kapagi yukle:
+     cover/cover.jpg
+
+6. Ayarlari ekranda teyit et - kabul edilen dosya bicimi, kapak
+   olcu siniri ve zorunlu alanlar Partner Center'in kendi
+   ekranlarinda yazar. Bu dosyadaki EPUB ve kapak standart
+   olculerde, ama Google'in guncel sinirlarini ben dogrulayamadim
+   (yardim sayfalari tasinmis, 404 veriyor). Ekrandaki uyarilari
+   esas al.
+
+7. Fiyat ve ulke secimi, sonra yayinla. Inceleme genelde birkac gun
+   surer.
+
+
+--------------------------------------------------------------------
+4. OKUMADAN YUKLEME - RISK UYARISI
+--------------------------------------------------------------------
+
+Sen "en cok hangi konularda kitap satiliyorsa o turden olustur ve
+sisteme yukle" dedin, coklu olarak. Bunu yapmadim ve nedeni su.
+
+Google Play Kitaplar yayinci politikasindan, dogrudan alinti
+(support.google.com/books/partner/answer/1067634):
+
+  "We prohibit content that is spammy, misleading, provides a poor
+   user experience or contains malware."
+
+Kotu deneyim tanimi icinde sunlar gecer:
+
+  "gibberish, nonsensical, or repetitive text that provides no
+   narrative or educational value"
+
+  "lacks the depth and curation necessary to provide a meaningful
+   reading experience"
+
+Yaptirim bolumunde Google'in yapabilecekleri siralanir ve icinde su
+madde var:
+
+  "Delete your Google account"
+
+Yani: satan konu basliklarini tarayip seri halinde derinligi olmayan
+kitap yukleme kalibi, tam olarak bu maddelerin tarif ettigi kalip.
+Riski sadece kitabin kaldirilmasi degil - Gmail'in, YouTube kanalin
+ve Play hesabin dahil tum Google hesabin.
+
+Bu yuzden tek bir kitap yaptim, ve gercekten senin yaptigin isten
+cikardim: codepad'in uc platformdaki insasi. Derinligi var, kaynagi
+acik, iddialari dogrulanabilir. Bu politika maddelerinin hicbirine
+takilmaz.
+
+Not: Play Kitaplar'in yapay zeka iceriginin beyan edilmesine dair bir
+kurali politika sayfalarinda GECMIYOR - iki sayfayi da bastan sona
+okuttum. (Amazon KDP'de boyle bir beyan var, Google'da yok.) Yine de
+Play'e yuklerken "AI ile olusturuldu mu" diye bir alan cikarsa dogru
+cevapla; yanlis beyan "misleading" maddesine girer.
+
+
+--------------------------------------------------------------------
+5. SATIS ICIN GERCEKCI OLAN
+--------------------------------------------------------------------
+
+Bilinmeyen bir kunyeyle, pazarlamasiz, en satan kategorilerde
+(roman, kisisel gelisim, polisiye) kitap satmak pratikte imkansiz -
+o kategoriler en doymus olanlar.
+
+Senin elinde baskasinda olmayan bir sey var: @proburakelci kanali,
+proburakelci.github.io ve uc tane calisir uygulama. Bu kitap o
+huniye oturuyor:
+
+  video izleyen -> uygulamayi kullanan -> kitabi alan
+  kitabi okuyan -> uygulamayi indiren -> kanala gelen
+
+Bu "kendi kendine buyuyen" dongunun ta kendisi. Rastgele bir
+"satan konu" kitabinda boyle bir donguye sahip olmazsin.
+
+Onerim:
+  1. Once bu kitabi yayinla.
+  2. sosyal-medya/ klasorundeki 7 videonun aciklamalarina kitabin
+     linkini ekle.
+  3. Satis rakamlarini gor. Ikinci kitabi ilkinin verisine gore
+     yaz - konuyu tahminle degil, olcumle sec.
+
+Ikinci kitap icin hazir duran konular (hepsi senin gercek isinden):
+  - "The Zero Permission App" - izin istemeyen yazilim tasarimi
+  - "Tests for Things With No Interface" - arayuzu olmayan
+    ozelliklerin testi
+  - Turkce bir versiyon: Turkce teknik kitap pazari cok daha az
+    doymus ve senin kitlen zaten Turkce konusuyor
